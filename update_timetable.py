@@ -39,6 +39,7 @@ SUBJECTS = {
     ],
     "EXTRA": [
         "Career Readiness for Modern Workspace Theory",
+        "2024-2028 Entrepreneurship Track, Research Track & Industry Track Theory",
     ],
     "ELECTIVES": [
         "AIML-Elective-1(Agentic AI) Group-A",
