@@ -13,9 +13,9 @@
     "start": "11:00",
     "end": "13:00",
     "subject": "AIML-Elective-1(Agentic AI) Group-A",
-    "professor": "Dr. M Shiva Rama Krishna, Mr. Shaik Nageen, Mr. Vishnu Vardhan Pingali",
+    "professor": "Dr. M Shiva Rama Krishna, Mr. Shaik Nageen, Mr Vishnuvardhan",
     "kind": "Lab",
-    "room": "Law Block E-302"
+    "room": "Law Block E-301"
   },
   {
     "day": "Monday",
@@ -24,7 +24,16 @@
     "subject": "AIML-Elective-1(Agentic AI) Group-A",
     "professor": "Dr. M Shiva Rama Krishna",
     "kind": "Theory",
-    "room": "Law Block E-302"
+    "room": "Law Block E-301"
+  },
+  {
+    "day": "Monday",
+    "start": "17:00",
+    "end": "18:00",
+    "subject": "Brain Computer Interface",
+    "professor": "Dr. Rupinder Saini",
+    "kind": "Theory",
+    "room": "Law Block E-301"
   },
   {
     "day": "Tuesday",
@@ -49,7 +58,7 @@
     "start": "12:00",
     "end": "13:00",
     "subject": "Brain Computer Interface",
-    "professor": "Dr. Ali Nadim Alhaj",
+    "professor": "Dr. Rupinder Saini",
     "kind": "Theory",
     "room": "Law Block E-301"
   },
@@ -73,21 +82,12 @@
   },
   {
     "day": "Wednesday",
-    "start": "11:00",
-    "end": "12:00",
-    "subject": "Brain Computer Interface",
-    "professor": "Dr. Ali Nadim Alhaj",
-    "kind": "Theory",
-    "room": "Law Block E-301"
-  },
-  {
-    "day": "Wednesday",
     "start": "14:00",
     "end": "15:00",
     "subject": "AIML-Elective-1(Agentic AI) Group-A",
     "professor": "Dr. M Shiva Rama Krishna",
     "kind": "Theory",
-    "room": "Law Block E-302"
+    "room": "Law Block E-301"
   },
   {
     "day": "Wednesday",
@@ -112,7 +112,7 @@
     "start": "10:00",
     "end": "11:00",
     "subject": "Brain Computer Interface",
-    "professor": "Dr. Ali Nadim Alhaj",
+    "professor": "Dr. Rupinder Saini",
     "kind": "Theory",
     "room": "Law Block E-301"
   },
@@ -132,7 +132,7 @@
     "subject": "AIML-Elective-1(Agentic AI) Group-A",
     "professor": "Dr. M Shiva Rama Krishna",
     "kind": "Theory",
-    "room": "Law Block E-302"
+    "room": "Law Block E-301"
   },
   {
     "day": "Thursday",
@@ -168,6 +168,15 @@
     "subject": "Generative AI",
     "professor": "Dr K Bhasker Reddy, Mr. Sai Teja",
     "kind": "Lab",
+    "room": "Law Block E-301"
+  },
+  {
+    "day": "Friday",
+    "start": "15:00",
+    "end": "16:00",
+    "subject": "AIML-Elective-2(Applied Computer Vision) Group-A",
+    "professor": "Dr. Lokendra Gour",
+    "kind": "Theory",
     "room": "Law Block E-301"
   }
 ]
